@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* p{
+            color:aqua;
+            font-size: 60px;
+            text-shadow: 5px 2px 8px black,2px 5px 8px yellow;
+            text-align: center;
+            
+        } */
+         body{
+            background-color: black;
+         }
+         @layer morespecial, base, special ;
+        @layer base{
+            .para{
+               color: bisque;
+            }
+        }
+         
+        @layer special{
+            .highlight-para{
+               
+                color:aquamarine;
+                font-size: 40px;
+            }
+        }
+        @layer morespecial{
+            .span{
+                color:blue;
+            }
+        }
+      
+    </style>
+</head>
+<body>
+    <p class="para span highlight-para">Hello world</p>
+</body>
+</html>

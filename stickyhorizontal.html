@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .container{
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 10px;
+    padding: 20px;
+  
+}
+
+.box{
+    
+    position: sticky;
+    left:30px;
+}
+
+.box img{
+    width: 800px;
+    height: 800px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+p{
+    background:linear-gradient(orange,white,green);
+    padding:20px;
+}
+body{
+    background:black
+}
+        </style>
+</head>
+<body>
+     <p style="color: black; font-size: 30px; text-align: center;">Independence Day</p>
+    <div class="container">
+        <div class="box" id="box1"><img src="https://i.pinimg.com/736x/2f/78/34/2f7834131dc77e38b82b6ed40149fd1a.jpg" alt="Image 1"></div>
+        <div class="box" id="box2"><img src="https://i.pinimg.com/736x/1c/a6/79/1ca67981397f9bd4e8aff5ca756b68db.jpg" alt="Image 2"></div>
+        <div class="box" id="box3"><img src="https://i.pinimg.com/1200x/11/bf/01/11bf0122e1e6cfed1602f6629fc13b3d.jpg" alt="Image 3"></div>
+        <div class="box" id="box4"><img src="https://i.pinimg.com/736x/7f/d7/c0/7fd7c080b5b4d1efe6811432ae26db64.jpg" alt="Image 4"></div>
+        <div class="box" id="box5"><img src="https://i.pinimg.com/736x/d3/48/5f/d3485fd2a5f5471553cb20634224b965.jpg" alt="Image 5"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    button{
+      width:150px;
+      height:80px;
+      font-size: 20px;
+      background-color: white;
+    }
+    button:hover{
+      color:white;
+      background-color: black;
+    }
+    button:active{
+      background-color: grey;
+    }
+    button:focus{
+      background-color: whitesmoke;
+    }
+    input[type="checkbox"]{
+      width: 20px;
+      height: 20px;
+    }
+    input[type="checkbox"]:checked{
+      box-shadow: 3px 3px 3px 3px black;
+      accent-color: red;
+
+    }
+    a:link{
+        font-size:30px ;
+        text-decoration: none;
+    }
+    a:visited{
+        color:grey;
+    }
+    input:required{
+        
+        border-color:red;
+        font-size:20px;
+    }
+    input:enabled{
+        border-width:0px 0px 1px 1px;
+    }
+    input:read-write{
+        background-color: transparent;
+    }
+    input:read-only{
+        background-color:grey;
+        color:white
+    }
+  
+    input:disabled{
+        background-color: aqua;
+    }
+   input:in-range{
+    border: 2px solid green;
+    background-color: lightgreen;
+}
+input:out-of-range{
+    border: 2px solid red;
+    background-color: pink;
+}
+:where(h1, h2, h3){
+    color: blue;
+}
+  
+    </style>
+</head>
+<body>
+  <h1>heading1</h1>
+  <h2>heading2</h2>
+  <h3>heading3</h3>
+  <button type="button">Click me</button>
+  <input type="checkbox" name="checkbox" id="checkbox">
+  <a href="#5" >link</a>
+  <a href="#1" >link</a>
+  <a href="#2" >link</a>
+  <form><br>
+    <input type="text" placeholder="Name" required><br><br>
+    <input type="text" value="Mr." readonly/><br><br>
+    <input type="number" value="28" disabled><br><br>
+    <input type="number" min="18" max="60" placeholder="number" invalid/><br><br>
+    <input type="phonenumber"  placeholder="number" valid/><br><br>
+    <label>Age:</label>
+    <input type="number" min="18" max="60">
+    <button type="submt" required>submit</button>
+  </form>
+
+</body>
+</html>
